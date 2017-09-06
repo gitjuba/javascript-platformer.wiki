@@ -1,3 +1,1 @@
-# Welcome to the javascript-platformer wiki!
-
-## Jumping physics
+# A Platforming Game
