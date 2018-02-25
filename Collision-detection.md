@@ -4,10 +4,10 @@ Let `(x, y)`, `(v_x, v_y)` and `(w, h)` denote the position, velocity and dimens
 respectively, of the player,
 and `(X, Y)` and `(W, H)` the corresponding attributes of an obstacle. Compute the _overlaps_
 ```
-a_L = x + w - X
-a_R = X + W - x
-a_T = y + h - Y
-a_B = Y + H - y
+a_L = x + w - X,
+a_R = X + W - x,
+a_T = y + h - Y,
+a_B = Y + H - y,
 ```
 called, respectively, the left, right, top and bottom overlaps. Player and obstacle _collide_
 if all the above overlaps are positive numbers.
